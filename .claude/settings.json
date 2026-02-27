@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Halabi Pc/Desktop/Claude Code introduction/Untapped Revenue/untapped-revenue/content/blog/**)"
+    ]
+  }
+}
